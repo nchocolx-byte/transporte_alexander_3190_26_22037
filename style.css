@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    background-color: #1e88e5;
+}
+
+header{
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+#hero{
+    min-height: 100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url(img/photo.avif);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    padding: 0 1rem;
+}
+
+#hero h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#hero p{
+    max-width: 700px;
+}
+
+.cta-button{
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 2rem;
+    font-size: 1rem;
+}
+
+.cta-button:hover{
+    background-color: #ee0c0c;
+}
+
+#vehiculos{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#vehiculos h2{
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.vehiculos-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.vehiculo-card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.vehiculo-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.vehiculo-card h3{
+    padding: 1rem;
+    color: #333;
+}
+
+.precio{
+    color: #ff6b6b;
+    font-weight: bold;
+    padding: 0 1rem;
+}
+
+.descripcion{
+    padding: .5rem 1rem;
+    color: #666;
+}
+
+.vehiculo-card button{
+    margin: 1rem;
+    padding: .5rem 1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.vehiculo-card button:hover{
+    background-color: #090202;
+}
+
+#contacto{
+    background-color: white;
+    padding: 2rem;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contacto h2{
+    margin-bottom: 1rem;
+}
+
+#contacto button{
+    background-color: rgb(121, 177, 226);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: .5rem 1rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+#contacto button:hover{
+    background-color: #4995ff;
+}
+
+footer{
+    background-color: #090202;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+@media screen and (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+
+    .vehiculos-grid{
+        grid-template-columns: 1fr;
+    }
+
+    #hero h1{
+        font-size: 2rem;
+    }
+
+}

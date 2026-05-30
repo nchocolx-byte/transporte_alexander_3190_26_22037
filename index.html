@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportes y Soluciones</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                Transportes y Soluciones
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#vehiculos">Vehículos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero">
+
+            <h1>Somos los especialistas en transporte</h1>
+
+            <p>
+                Te ofrecemos los mejores servicios en transporte de mudanzas,
+                extracción de ripio y otros.
+            </p>
+
+            <button class="cta-button" onclick="mostrarVehiculos()">
+                Ver tipos vehículos
+            </button>
+
+        </section>
+
+        <section id="vehiculos" style="display:none;">
+
+            <h2>Tipos de vehículos disponibles</h2>
+
+            <div class="vehiculos-grid">
+
+                <div class="vehiculo-card">
+                    <img src="img/jac.JPG" alt="jac">
+
+                    <h3>Ideal para mudanzas</h3>
+
+                    <p class="precio">13Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+                <div class="vehiculo-card">
+                    <img src="img/kia2008.JPG" alt="kia">
+
+                    <h3>Ideal para extracción de basura y ripio</h3>
+
+                    <p class="precio">10Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+                <div class="vehiculo-card">
+                    <img src="img/kia2013.jpg" alt="kia">
+
+                    <h3>Ideal para mudanzas en edificios</h3>
+
+                    <p class="precio">10Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+                <div class="vehiculo-card">
+                    <img src="img/pikcup.JPG" alt="pickup">
+
+                    <h3>Ideal para traslado de materiales</h3>
+
+                    <p class="precio">8Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+                <div class="vehiculo-card">
+                    <img src="img/izuzu.png" alt="camion">
+
+                    <h3>Ideal para traslado de mercadería</h3>
+
+                    <p class="precio">15Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+                <div class="vehiculo-card">
+                    <img src="img/hino.jpg" alt="hino">
+
+                    <h3>Ideal para traslado de mercadería pesada</h3>
+
+                    <p class="precio">18Q por kilómetro</p>
+
+                    <p class="descripcion">
+                        Contamos con personal capacitado para realizar cada tipo de viaje.
+                    </p>
+
+                    <button>Cotizar</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <section id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>50008888</p>
+        <button>Llamar</button>
+
+        <p>26110100</p>
+        <button>Llamar</button>
+
+    </section>
+
+    <footer>
+
+        <div class="snetwork">
+     <main>
+    <p>puedes encontrarnos en nuestras redes sociales</p>
+  <a href="https://www.facebook.com/" target="_blank">
+    <img src="https://github.com/mperaltah1/html-css-from-scratch/blob/main/imagenes/icon-facebook.webp?raw=true" alt="Facebook" width="60" height="60" />
+     <a href="https://www.instagram.com/?hl=es" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1280px-Instagram_icon.png" alt="instagram" width="60" height="60" />
+</a>
+<a href="https://web.whatsapp.com/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="whatsapp" width="60" height="60" />
+</a>
+</main>
+        </div>
+
+        <p>&copy; Premium Homes. Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script>
+
+        function mostrarVehiculos() {
+
+            document.getElementById("vehiculos").style.display = "block";
+
+            document.getElementById("vehiculos")
+            .scrollIntoView({ behavior: "smooth" });
+
+        }
+
+    </script>
+
+</body>
+</html>
